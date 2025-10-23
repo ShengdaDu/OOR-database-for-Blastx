@@ -1,0 +1,24 @@
+{
+  "version": "1.2",
+  "dbname": "OOR_5EXE",
+  "dbtype": "Protein",
+  "db-version": 5,
+  "description": "OOR_5EXE.fasta",
+  "number-of-letters": 1024,
+  "number-of-sequences": 3,
+  "last-updated": "2025-08-03T10:53:00",
+  "number-of-volumes": 1,
+  "bytes-total": 50939,
+  "bytes-to-cache": 1148,
+  "files": [
+    "OOR_5EXE.pdb",
+    "OOR_5EXE.phr",
+    "OOR_5EXE.pin",
+    "OOR_5EXE.pog",
+    "OOR_5EXE.pos",
+    "OOR_5EXE.pot",
+    "OOR_5EXE.psq",
+    "OOR_5EXE.ptf",
+    "OOR_5EXE.pto"
+  ]
+}
